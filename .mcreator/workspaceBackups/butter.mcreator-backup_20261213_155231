@@ -1,0 +1,85 @@
+{
+  "mod_elements": [
+    {
+      "name": "Butter",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "butter",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/butter/neoforge/biome_modifier/butter_biome_modifier.json",
+          "src/main/resources/assets/butter/models/item/butter_spawn_egg.json",
+          "src/main/java/net/butter/met/client/renderer/ButterRenderer.java",
+          "src/main/java/net/butter/met/entity/ButterEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "Crown",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crown",
+      "metadata": {
+        "files": [
+          "src/main/java/net/butter/met/item/CrownItem.java",
+          "src/main/resources/assets/butter/models/item/crown_helmet.json"
+        ]
+      }
+    },
+    {
+      "name": "Byttur",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "byttur"
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "ITEMS:minecraft:head_armor": [
+      "~Crown@CUSTOM:Crown.helmet"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.butter.butter_spawn_egg": "pig? Spawn Egg",
+      "entity.butter.butter": "pig?",
+      "item.butter.crown_helmet": "Crown"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/butter/met/init/ButterModEntities.java",
+      "src/main/java/net/butter/met/init/ButterModEntityRenderers.java",
+      "src/main/java/net/butter/met/init/ButterModItems.java",
+      "src/main/java/net/butter/met/ButterMod.java",
+      "src/main/java/net/butter/met/init/ButterModTabs.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/neoforge.mods.toml"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "butter",
+    "modName": "butter",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "net.butter.met"
+  },
+  "mcreatorVersion": 202600349611
+}
